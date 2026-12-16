@@ -1,21 +1,45 @@
-# Local research and temporary materials
-/Paper/
-/PDF/
-/tmp/
-/Project documents/
-/Report/
-/Snake_Robot_Test_Results_*/
-/prosthetic-rehab-wokwi/
-*.pdf
-*.tmp
+# Keep local credentials out of future commits
 .env
 .env.*
+*.pem
+*.key
 
-# Keep design renders and reconstruction examples, exclude raw camera media
-/IMAGES/*
-!/IMAGES/*.png
+# Reports, drafts, local recordings and working files
+/Project documents/
+/Report/
+/tmp/
+/output/
+/Paper/*
+!/Paper/Electrical Diagram/
+!/Paper/Trial Speed Comparison/
+!/Paper/Video Motion Figures/
+!/Paper/Final Uniform Tire Gait Comparison.png
+/Paper/Video Motion Figures/**/*.json
+/Paper/Video Motion Figures/**/*.jpg
+/Paper/Video Motion Figures/Direction Grids/fig8_076.6.png
+/PDF/*
+!/PDF/*.py
+*.docx
+*.xlsx
+*.pdf
+!/Paper/Trial Speed Comparison/Trial Speed Comparison.pdf
+*.tmp
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.bgr
+/Snake_Robot_Test_Results_*/File_list.csv
+/Snake_Robot_Test_Results_*/README.txt
+/depth_output/*
+!/depth_output/.gitkeep
+/depth_v3_reconstruction/input_videos/*
+!/depth_v3_reconstruction/input_videos/.gitkeep
+/depth_v3_reconstruction/output/*/
+!/depth_v3_reconstruction/output/test/
+/depth_v3_reconstruction/output/test/*.json
 
-# Python and editors
+# Python, local tools and upstream documentation with a sample API key
 __pycache__/
 *.py[cod]
 .venv/
@@ -26,19 +50,5 @@ venv/
 .mypy_cache/
 .DS_Store
 Thumbs.db
-
-# Separately installed upstream repositories and model weights
-/Depth-Anything-V2/
-/external/Depth-Anything-3/
-*.pth
-*.pt
-*.ckpt
-*.safetensors
-
-# Generated data and local input videos
-/depth_output/
-/output/
-/depth_v3_reconstruction/output/*
-!/depth_v3_reconstruction/output/.gitkeep
-/depth_v3_reconstruction/input_videos/*
-!/depth_v3_reconstruction/input_videos/.gitkeep
+/external/Depth-Anything-3/docs/CLI.md
+/external/Depth-Anything-3/assets/images/da3_teaser.png

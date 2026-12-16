@@ -1,0 +1,28 @@
+{
+  "distance_cm": 100,
+  "commanded_amplitude_deg": 20,
+  "commanded_phase_deg": 130,
+  "commanded_frequency_hz": 0.595,
+  "terrain": "Flat, dry surface",
+  "times_s": [
+    12.3,
+    12.5,
+    12.0,
+    12.3,
+    12.1
+  ],
+  "speeds_cm_s": [
+    8.130081300813007,
+    8.0,
+    8.333333333333334,
+    8.130081300813007,
+    8.264462809917356
+  ],
+  "mean_time_s": 12.24,
+  "mean_speed_cm_s": 8.171591748975342,
+  "sample_sd_cm_s": 0.13007241925252766,
+  "simulation_cm_s": 8.4,
+  "absolute_difference_cm_s": 0.22840825102465878,
+  "deviation_pct": 2.719145845531652,
+  "provenance": "Latest corrected camera-timed trial durations supplied by user in R1-R5 presentation order; speeds calculated as 100 cm divided by time."
+}

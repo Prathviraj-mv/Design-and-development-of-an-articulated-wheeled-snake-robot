@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1190" viewBox="0 0 1800 1190"><rect width="100%" height="100%" fill="white"/>
+<text x="900" y="40" dominant-baseline="central" text-anchor="middle" font-family="Arial" font-size="32" font-weight="700" fill="#202020">IMPLEMENTED ELECTRICAL ARCHITECTURE</text>
+<rect x="70" y="90" width="350" height="100" fill="#f5f5f5" stroke="#202020" stroke-width="2"/>
+<text x="245.0" y="125.5" dominant-baseline="central" text-anchor="middle" font-family="Arial" font-size="25" font-weight="700" fill="#202020">3S LiPo battery</text>
+<text x="245.0" y="154.5" dominant-baseline="central" text-anchor="middle" font-family="Arial" font-size="22" font-weight="400" fill="#202020">11.1 V nominal / 12.6 V full</text>
+<rect x="510" y="105" width="240" height="70" fill="#f5f5f5" stroke="#202020" stroke-width="2"/>
+<text x="630.0" y="140.0" dominant-baseline="central" text-anchor="middle" font-family="Arial" font-size="25" font-weight="700" fill="#202020">Fuse + switch</text>
+<polyline points="420,140 510,140" fill="none" stroke="#aa3028" stroke-width="3"/>
+<polygon points="510,140 498.2941876694152,145.654551943446 498.2941876694152,134.345448056554" fill="#aa3028"/>
+<polyline points="750,140 1700,140 1700,215 245,215" fill="none" stroke="#aa3028" stroke-width="3"/>
+<text x="1210" y="115" dominant-baseline="central" text-anchor="middle" font-family="Arial" font-size="21" font-weight="400" fill="#aa3028">Switched battery bus</text>
+<rect x="80" y="250" width="330" height="100" fill="#fcf2f0" stroke="#202020" stroke-width="2"/>
+<text x="245.0" y="285.5" dominant-baseline="central" text-anchor="middle" font-family="Arial" font-size="25" font-weight="700" fill="#202020">Buck converter 1</text>
+<text x="245.0" y="314.5" dominant-baseline="central" text-anchor="middle" font-family="Arial" font-size="22" font-weight="400" fill="#202020">5.1 V — Raspberry Pi</text>
+<polyline points="245,215 245,250" fill="none" stroke="#aa3028" stroke-width="3"/>
+<polygon points="245,250 239.345448056554,238.2941876694152 250.654551943446,238.2941876694152" fill="#aa3028"/>
+<rect x="500" y="250" width="330" height="100" fill="#fcf2f0" stroke="#202020" stroke-width="2"/>
+<text x="665.0" y="285.5" dominant-baseline="central" text-anchor="middle" font-family="Arial" font-size="25" font-weight="700" fill="#202020">Buck converter 2</text>
+<text x="665.0" y="314.5" dominant-baseline="central" text-anchor="middle" font-family="Arial" font-size="22" font-weight="400" fill="#202020">5 V — control / logic</text>
+<polyline points="665,215 665,250" fill="none" stroke="#aa3028" stroke-width="3"/>
+<polygon points="665,250 659.345448056554,238.2941876694152 670.654551943446,238.2941876694152" fill="#aa3028"/>
+<rect x="920" y="250" width="330" height="100" fill="#fcf2f0" stroke="#202020" stroke-width="2"/>
+<text x="1085.0" y="285.5" dominant-baseline="central" text-anchor="middle" font-family="Arial" font-size="25" font-weight="700" fill="#202020">Buck converter 3</text>
+<text x="1085.0" y="314.5" dominant-baseline="central" text-anchor="middle" font-family="Arial" font-size="22" font-weight="400" fill="#202020">6 V — servo group A</text>
+<polyline points="1085,215 1085,250" fill="none" stroke="#aa3028" stroke-width="3"/>
+<polygon points="1085,250 1079.345448056554,238.2941876694152 1090.654551943446,238.2941876694152" fill="#aa3028"/>
+<rect x="1340" y="250" width="330" height="100" fill="#fcf2f0" stroke="#202020" stroke-width="2"/>
+<text x="1505.0" y="285.5" dominant-baseline="central" text-anchor="middle" font-family="Arial" font-size="25" font-weight="700" fill="#202020">Buck converter 4</text>
+<text x="1505.0" y="314.5" dominant-baseline="central" text-anchor="middle" font-family="Arial" font-size="22" font-weight="400" fill="#202020">6 V — servo group B</text>
+<polyline points="1505,215 1505,250" fill="none" stroke="#aa3028" stroke-width="3"/>
+<polygon points="1505,250 1499.345448056554,238.2941876694152 1510.654551943446,238.2941876694152" fill="#aa3028"/>
+<rect x="80" y="510" width="330" height="110" fill="#f5f5f5" stroke="#202020" stroke-width="2"/>
+<text x="245.0" y="550.5" dominant-baseline="central" text-anchor="middle" font-family="Arial" font-size="25" font-weight="700" fill="#202020">Raspberry Pi</text>
+<text x="245.0" y="579.5" dominant-baseline="central" text-anchor="middle" font-family="Arial" font-size="22" font-weight="400" fill="#202020">High-level processing</text>
+<rect x="500" y="510" width="330" height="110" fill="#f5f5f5" stroke="#202020" stroke-width="2"/>
+<text x="665.0" y="550.5" dominant-baseline="central" text-anchor="middle" font-family="Arial" font-size="25" font-weight="700" fill="#202020">Arduino Uno</text>
+<text x="665.0" y="579.5" dominant-baseline="central" text-anchor="middle" font-family="Arial" font-size="22" font-weight="400" fill="#202020">Motion control</text>
+<rect x="1060" y="510" width="370" height="110" fill="#f5f5f5" stroke="#202020" stroke-width="2"/>
+<text x="1245.0" y="550.5" dominant-baseline="central" text-anchor="middle" font-family="Arial" font-size="25" font-weight="700" fill="#202020">Servo driver</text>
+<text x="1245.0" y="579.5" dominant-baseline="central" text-anchor="middle" font-family="Arial" font-size="22" font-weight="400" fill="#202020">PWM signals — 8 channels</text>
+<rect x="80" y="800" width="330" height="100" fill="#f5f5f5" stroke="#202020" stroke-width="2"/>
+<text x="245.0" y="835.5" dominant-baseline="central" text-anchor="middle" font-family="Arial" font-size="25" font-weight="700" fill="#202020">Camera</text>
+<text x="245.0" y="864.5" dominant-baseline="central" text-anchor="middle" font-family="Arial" font-size="22" font-weight="400" fill="#202020">CSI ribbon connection</text>
+<rect x="500" y="800" width="330" height="100" fill="#f5f5f5" stroke="#202020" stroke-width="2"/>
+<text x="665.0" y="835.5" dominant-baseline="central" text-anchor="middle" font-family="Arial" font-size="25" font-weight="700" fill="#202020">Motor driver bank</text>
+<text x="665.0" y="864.5" dominant-baseline="central" text-anchor="middle" font-family="Arial" font-size="22" font-weight="400" fill="#202020">Channels matched to motors</text>
+<rect x="1060" y="800" width="300" height="100" fill="#f5f5f5" stroke="#202020" stroke-width="2"/>
+<text x="1210.0" y="835.5" dominant-baseline="central" text-anchor="middle" font-family="Arial" font-size="25" font-weight="700" fill="#202020">Servos 1–4</text>
+<text x="1210.0" y="864.5" dominant-baseline="central" text-anchor="middle" font-family="Arial" font-size="22" font-weight="400" fill="#202020">Group A — 6 V</text>
+<rect x="1460" y="800" width="300" height="100" fill="#f5f5f5" stroke="#202020" stroke-width="2"/>
+<text x="1610.0" y="835.5" dominant-baseline="central" text-anchor="middle" font-family="Arial" font-size="25" font-weight="700" fill="#202020">Servos 5–8</text>
+<text x="1610.0" y="864.5" dominant-baseline="central" text-anchor="middle" font-family="Arial" font-size="22" font-weight="400" fill="#202020">Group B — 6 V</text>
+<rect x="500" y="1030" width="330" height="90" fill="#f5f5f5" stroke="#202020" stroke-width="2"/>
+<text x="665.0" y="1060.5" dominant-baseline="central" text-anchor="middle" font-family="Arial" font-size="25" font-weight="700" fill="#202020">DC geared motors</text>
+<text x="665.0" y="1089.5" dominant-baseline="central" text-anchor="middle" font-family="Arial" font-size="22" font-weight="400" fill="#202020">30 rpm / 5 kg·cm</text>
+<polyline points="245,350 245,510" fill="none" stroke="#aa3028" stroke-width="3"/>
+<polygon points="245,510 239.345448056554,498.2941876694152 250.654551943446,498.2941876694152" fill="#aa3028"/>
+<polyline points="665,350 665,510" fill="none" stroke="#aa3028" stroke-width="3"/>
+<polygon points="665,510 659.345448056554,498.2941876694152 670.654551943446,498.2941876694152" fill="#aa3028"/>
+<polyline points="665,410 1010,410 1245,410 1245,510" fill="none" stroke="#aa3028" stroke-width="3"/>
+<polygon points="1245,510 1239.345448056554,498.2941876694152 1250.654551943446,498.2941876694152" fill="#aa3028"/>
+<text x="1090" y="385" dominant-baseline="central" text-anchor="middle" font-family="Arial" font-size="21" font-weight="400" fill="#aa3028">5 V logic</text>
+<polyline points="1010,410 1010,740 790,740 790,800" fill="none" stroke="#aa3028" stroke-width="3"/>
+<polygon points="790,800 784.345448056554,788.2941876694152 795.654551943446,788.2941876694152" fill="#aa3028"/>
+<text x="900" y="715" dominant-baseline="central" text-anchor="middle" font-family="Arial" font-size="21" font-weight="400" fill="#aa3028">Driver logic</text>
+<polyline points="1085,350 1085,455 1475,455 1475,750 1210,750 1210,800" fill="none" stroke="#aa3028" stroke-width="3"/>
+<polygon points="1210,800 1204.345448056554,788.2941876694152 1215.654551943446,788.2941876694152" fill="#aa3028"/>
+<text x="1420" y="430" dominant-baseline="central" text-anchor="middle" font-family="Arial" font-size="21" font-weight="400" fill="#aa3028">6 V — group A</text>
+<polyline points="1505,350 1670,350 1670,800" fill="none" stroke="#aa3028" stroke-width="3"/>
+<polygon points="1670,800 1664.345448056554,788.2941876694152 1675.654551943446,788.2941876694152" fill="#aa3028"/>
+<text x="1680" y="480" dominant-baseline="central" text-anchor="middle" font-family="Arial" font-size="21" font-weight="400" fill="#aa3028">6 V</text>
+<polyline points="245,800 245,620" fill="none" stroke="#235f96" stroke-width="3" stroke-dasharray="9 7"/>
+<polygon points="245,620 250.654551943446,631.7058123305848 239.345448056554,631.7058123305848" fill="#235f96"/>
+<text x="305" y="710" dominant-baseline="central" text-anchor="middle" font-family="Arial" font-size="21" font-weight="400" fill="#235f96">CSI</text>
+<polyline points="410,565 500,565" fill="none" stroke="#235f96" stroke-width="3" stroke-dasharray="9 7"/>
+<polygon points="500,565 488.2941876694152,570.654551943446 488.2941876694152,559.345448056554" fill="#235f96"/>
+<text x="455" y="475" dominant-baseline="central" text-anchor="middle" font-family="Arial" font-size="21" font-weight="400" fill="#235f96">Serial</text>
+<polyline points="830,565 1060,565" fill="none" stroke="#235f96" stroke-width="3" stroke-dasharray="9 7"/>
+<polygon points="1060,565 1048.2941876694151,570.654551943446 1048.2941876694151,559.345448056554" fill="#235f96"/>
+<text x="945" y="540" dominant-baseline="central" text-anchor="middle" font-family="Arial" font-size="21" font-weight="400" fill="#235f96">I²C / control</text>
+<polyline points="665,620 665,800" fill="none" stroke="#235f96" stroke-width="3" stroke-dasharray="9 7"/>
+<polygon points="665,800 659.345448056554,788.2941876694152 670.654551943446,788.2941876694152" fill="#235f96"/>
+<text x="745" y="680" dominant-baseline="central" text-anchor="middle" font-family="Arial" font-size="21" font-weight="400" fill="#235f96">PWM / direction</text>
+<polyline points="1160,620 1160,800" fill="none" stroke="#235f96" stroke-width="3" stroke-dasharray="9 7"/>
+<polygon points="1160,800 1154.345448056554,788.2941876694152 1165.654551943446,788.2941876694152" fill="#235f96"/>
+<polyline points="1350,620 1410,620 1410,710 1570,710 1570,800" fill="none" stroke="#235f96" stroke-width="3" stroke-dasharray="9 7"/>
+<polygon points="1570,800 1564.345448056554,788.2941876694152 1575.654551943446,788.2941876694152" fill="#235f96"/>
+<text x="1300" y="665" dominant-baseline="central" text-anchor="middle" font-family="Arial" font-size="21" font-weight="400" fill="#235f96">PWM</text>
+<polyline points="665,900 665,1030" fill="none" stroke="#aa3028" stroke-width="3"/>
+<polygon points="665,1030 659.345448056554,1018.2941876694152 670.654551943446,1018.2941876694152" fill="#aa3028"/>
+<text x="765" y="970" dominant-baseline="central" text-anchor="middle" font-family="Arial" font-size="21" font-weight="400" fill="#aa3028">Motor outputs</text>
+<polyline points="800,140 800,215 30,215 30,965 460,965 460,850 500,850" fill="none" stroke="#aa3028" stroke-width="3"/>
+<polygon points="500,850 488.2941876694152,855.654551943446 488.2941876694152,844.345448056554" fill="#aa3028"/>
+<text x="225" y="940" dominant-baseline="central" text-anchor="middle" font-family="Arial" font-size="21" font-weight="400" fill="#aa3028">Battery → motor power</text>
+<text x="900" y="1160" dominant-baseline="central" text-anchor="middle" font-family="Arial" font-size="23" font-weight="700" fill="#202020">All modules share a common ground.</text>
+</svg>

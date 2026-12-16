@@ -1,0 +1,8 @@
+{
+  "name": "Simulated FSR force sensor",
+  "author": "Rehab demo",
+  "pins": ["OUT"],
+  "controls": [
+    { "id": "force", "label": "Applied force (simulated %)", "type": "range", "min": 0, "max": 100, "step": 1 }
+  ]
+}

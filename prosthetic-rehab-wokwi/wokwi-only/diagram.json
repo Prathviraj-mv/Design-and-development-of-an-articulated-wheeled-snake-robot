@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "author": "Level 6 rehab demo",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-esp32-devkit-v1", "id": "esp", "top": 0, "left": 210, "attrs": {} },
+    { "type": "chip-force", "id": "thumb", "top": -110, "left": -60, "attrs": { "force": "0" } },
+    { "type": "chip-force", "id": "index", "top": 0, "left": -60, "attrs": { "force": "0" } },
+    { "type": "chip-force", "id": "palm", "top": 110, "left": -60, "attrs": { "force": "0" } },
+    { "type": "wokwi-led", "id": "ok", "top": 10, "left": 420, "attrs": { "color": "green", "label": "OK" } },
+    { "type": "wokwi-led", "id": "alert", "top": 100, "left": 420, "attrs": { "color": "red", "label": "OVERLOAD" } },
+    { "type": "wokwi-resistor", "id": "r1", "top": 60, "left": 490, "attrs": { "value": "220" } },
+    { "type": "wokwi-resistor", "id": "r2", "top": 150, "left": 490, "attrs": { "value": "220" } },
+    { "type": "board-ssd1306", "id": "oled", "top": -180, "left": 290, "attrs": {} },
+    { "type": "wokwi-pushbutton", "id": "next", "top": 230, "left": 430, "attrs": { "color": "blue", "label": "NEXT SENSOR", "bounce": "0" } }
+  ],
+  "connections": [
+    ["thumb:OUT", "esp:D34", "green", []],
+    ["index:OUT", "esp:D35", "blue", []],
+    ["palm:OUT", "esp:D32", "orange", []],
+    ["esp:D25", "ok:A", "green", []],
+    ["ok:C", "r1:1", "green", []],
+    ["r1:2", "esp:GND.1", "black", []],
+    ["esp:D26", "alert:A", "red", []],
+    ["alert:C", "r2:1", "red", []],
+    ["r2:2", "esp:GND.1", "black", []],
+    ["oled:VCC", "esp:3V3", "red", []],
+    ["oled:GND", "esp:GND.1", "black", []],
+    ["oled:SDA", "esp:D21", "blue", []],
+    ["oled:SCL", "esp:D22", "yellow", []],
+    ["next:1.l", "esp:D33", "blue", []],
+    ["next:2.l", "esp:GND.1", "black", []]
+  ],
+  "dependencies": {}
+}

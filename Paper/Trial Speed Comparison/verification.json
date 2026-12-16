@@ -1,0 +1,33 @@
+{
+  "checks": {
+    "latest_trial_times_match": true,
+    "mean_speed_correct": true,
+    "sample_sd_correct": true,
+    "deviation_correct": true,
+    "no_stale_trial_values": true,
+    "all_original_images_retained_in_order": true,
+    "all_images_unchanged": true,
+    "equations_1_to_18": true,
+    "references_1_to_16": true,
+    "figures_1_to_9": true,
+    "tables_I_to_VI": true,
+    "figure_citations_exist": true,
+    "table_citations_exist": true,
+    "abstract_200_words": true,
+    "abstract_bold_not_italic": true,
+    "all_figure_captions_10pt": true,
+    "all_table_captions_8pt": true,
+    "all_table_contents_8pt": true,
+    "doi_links_retained": true,
+    "six_email_links_retained": true,
+    "no_paragraph_trailing_spaces": true,
+    "six_pages": true
+  },
+  "page_count": 6,
+  "content_extent_pages": 5.874423509119932,
+  "statistics": {
+    "mean_cm_s": 8.139963817077398,
+    "sample_sd_cm_s": 0.09479213656897857,
+    "deviation_percent": 3.0956688443166995
+  }
+}

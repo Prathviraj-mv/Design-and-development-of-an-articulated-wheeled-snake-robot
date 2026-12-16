@@ -1,6 +1,6 @@
-# Snake Robot: Control, Vision and Reconstruction
+# Bionic Snake Robot
 
-This final-year project combines a wheeled snake robot with a Wi-Fi controller and camera-based perception. The desktop controller sends motor and servo commands to an ESP32. Separate vision tools estimate depth, detect obstacles, track motion and reconstruct 3D scenes from phone video.
+This wheeled snake robot uses six servos to bend and steer across uneven terrain. A Python desktop controller sends commands over Wi-Fi to an ESP32. Separate vision tools estimate depth, detect obstacles, track motion and reconstruct 3D scenes from phone video.
 
 ## Physical prototype
 

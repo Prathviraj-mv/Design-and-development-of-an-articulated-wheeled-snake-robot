@@ -1,0 +1,44 @@
+# Local research and temporary materials
+/Paper/
+/PDF/
+/tmp/
+/Project documents/
+/Report/
+/Snake_Robot_Test_Results_*/
+/prosthetic-rehab-wokwi/
+*.pdf
+*.tmp
+.env
+.env.*
+
+# Keep design renders and reconstruction examples, exclude raw camera media
+/IMAGES/*
+!/IMAGES/*.png
+
+# Python and editors
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.idea/
+.vscode/
+.pytest_cache/
+.mypy_cache/
+.DS_Store
+Thumbs.db
+
+# Separately installed upstream repositories and model weights
+/Depth-Anything-V2/
+/external/Depth-Anything-3/
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+
+# Generated data and local input videos
+/depth_output/
+/output/
+/depth_v3_reconstruction/output/*
+!/depth_v3_reconstruction/output/.gitkeep
+/depth_v3_reconstruction/input_videos/*
+!/depth_v3_reconstruction/input_videos/.gitkeep

@@ -1,0 +1,5 @@
+# Install the official Depth Anything 3 repository separately; see README.md.
+numpy
+opencv-python
+open3d
+torch

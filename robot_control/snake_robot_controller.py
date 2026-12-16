@@ -1,3 +1,4 @@
+import os
 import sys
 import time
 import math
@@ -7,9 +8,8 @@ from urllib.request import urlopen
 
 import pygame
 
-# Set this to the IP address printed by the ESP32 after it joins your hotspot.
-# Example for many phone hotspots: "192.168.43.123"
-ROBOT_HOST = "10.253.254.1"
+# Use the address printed by the ESP32 after it joins the network.
+ROBOT_HOST = os.environ.get("ROBOT_HOST", "").strip()
 # Phone hotspots can take noticeably longer than USB or a home router to
 # answer the first request; do not treat a brief delay as a lost robot.
 HTTP_TIMEOUT_SECONDS = 2.0
@@ -116,6 +116,9 @@ def connect_robot():
     global connection_status, connection_color
     if is_connected():
         disconnect_robot()
+        return
+    if not ROBOT_HOST:
+        log("Set ROBOT_HOST to the ESP32 IP address and restart the controller.")
         return
     try:
         with urlopen(f"http://{ROBOT_HOST}/status", timeout=HTTP_TIMEOUT_SECONDS) as response:
@@ -375,7 +378,7 @@ def draw_gui():
     draw_text("ONLINE" if is_connected() else "OFFLINE", 1230, 32, status_dot, font_small)
 
     draw_panel(pygame.Rect(30, 84, 1220, 82), "WI-FI CONNECTION")
-    draw_text(f"Robot IP: {ROBOT_HOST}", 54, 128)
+    draw_text(f"Robot IP: {ROBOT_HOST or 'not set'}", 54, 128)
     refresh_rect = pygame.Rect(590, 113, 160, 40)
     connect_rect = pygame.Rect(770, 113, 170, 40)
     draw_button(refresh_rect, "CHECK ROBOT", BLUE)

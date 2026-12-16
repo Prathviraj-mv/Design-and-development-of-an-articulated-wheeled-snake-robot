@@ -1,4 +1,4 @@
-# Bionic Snake Robot
+# Design and Development of an Articulated Wheeled Snake Robot
 
 This wheeled snake robot uses six servos to bend and steer across uneven terrain. A Python desktop controller sends commands over Wi-Fi to an ESP32. Separate vision tools estimate depth, detect obstacles, track motion and reconstruct 3D scenes from phone video.
 
@@ -37,12 +37,13 @@ Install [Git LFS](https://git-lfs.com/) before cloning. The V2 checkpoint, upstr
 The [desktop controller](robot_control/snake_robot_controller.py) and [ESP32 firmware](robot_control/snake_robot_firmware/snake_robot_firmware.ino) run independently of the vision tools.
 
 1. Open the firmware sketch in Arduino IDE with the ESP32 board package and the Adafruit PWM Servo Driver Library installed.
-2. Set `WIFI_SSID` and `WIFI_PASSWORD` in a local copy of the sketch. Keep real credentials out of Git. Upload the sketch and read the ESP32 IP address in Serial Monitor at 115200 baud.
-3. Connect the computer to the same Wi-Fi network. Set `ROBOT_HOST` in the Python controller to the IP address printed by the ESP32.
-4. From the project root, run the following commands and select **Connect** in the controller.
+2. Create `wifi_config.h` beside the `.ino` file. Define `WIFI_SSID` and `WIFI_PASSWORD` as `const char[]` strings containing your network name and password. Git ignores this local header.
+3. Upload the sketch and open Serial Monitor at 115200 baud. Note the ESP32 IP address.
+4. Connect the computer to the same Wi-Fi network. Run these commands in PowerShell from the project root, enter the address when prompted, then select **Connect** in the controller.
 
 ```powershell
 python -m pip install pygame
+$env:ROBOT_HOST = Read-Host "ESP32 IP address"
 python robot_control\snake_robot_controller.py
 ```
 

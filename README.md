@@ -24,7 +24,6 @@ This wheeled snake robot uses six servos to bend and steer across uneven terrain
 | `Snake_Robot_Test_Results_2026-11-17/` | Indoor and outdoor test images, detections and depth maps. |
 | `Paper/` | Wiring diagram, trial statistics, gait comparison and motion figures. |
 | `PDF/` | Python scripts for serial control and depth model import checks. |
-| `prosthetic-rehab-wokwi/` | Separate Wokwi project stored in the same workspace. |
 
 The depth path is **camera → metric depth → depth filtering → obstacle regions / free space → display**. The event-vision path derives brightness-change events from ordinary webcam frames; it does not require or reproduce a physical event camera. The fused dashboard shows both streams.
 

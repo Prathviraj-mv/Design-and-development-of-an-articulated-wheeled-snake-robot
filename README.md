@@ -4,9 +4,9 @@ This wheeled snake robot uses six servos to bend and steer across uneven terrain
 
 ## Physical prototype
 
- Assembled robot 
-
-| ![Overhead view of the assembled snake robot bent into a V](IMAGES/assmebled.jpg) | 
+| Assembled robot | Full-length view on grass |
+| :---: | :---: |
+| ![Overhead view of the assembled snake robot bent into a V](IMAGES/assmebled.jpg) | ![Overhead view of the snake robot stretched out on grass](IMAGES/grass1.jpg) |
 | **On uneven stones** | **On a slope** |
 | ![Robot body bending across uneven paving stones](IMAGES/rock.jpg) | ![Front wheels resting on a rock with the rear of the robot on grass](IMAGES/steep%20angle.jpg) |
 

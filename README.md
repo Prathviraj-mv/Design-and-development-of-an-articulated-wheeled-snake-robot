@@ -1,12 +1,16 @@
 # Snake Robot: Vision and Reconstruction
 
-This final-year project explores how a snake robot can use a single camera to estimate depth, detect obstacles and track motion. A separate workflow reconstructs 3D scenes from phone video. The prototypes focus on perception and leave robot control to a separate system.
+This final-year project explores how a wheeled snake robot can use a single camera to estimate depth, detect obstacles and track motion. A separate workflow reconstructs 3D scenes from phone video.
 
-![Snake robot design in a straight configuration](IMAGES/straight%20view.png)
-*Snake robot design, straight configuration.*
+## Physical prototype
 
-![Example reconstructed point cloud](IMAGES/point%20cloud.png)
-*Example point-cloud visualization.*
+| Assembled robot | Camera and wheel assembly |
+| :---: | :---: |
+| ![Overhead view of the assembled snake robot bent into a V](IMAGES/assmebled.jpg) | ![Side view of the camera mount, wiring and wheels](IMAGES/WhatsApp%20Image%202026-12-07%20at%2020.27.04.jpeg) |
+| **On uneven stones** | **On a slope** |
+| ![Robot body bending across uneven paving stones](IMAGES/rock.jpg) | ![Front wheels resting on a rock with the rear of the robot on grass](IMAGES/steep%20angle.jpg) |
+
+[Straight configuration](IMAGES/straight%20view.png) · [Curled configuration](IMAGES/curled%20view.png) · [Dimensioned drawing](IMAGES/dimensional%20view.png)
 
 ## Project layout
 
@@ -65,6 +69,8 @@ Change the camera index if needed; the scripts default to `1`. Press `Q` or `Esc
 ## 3D reconstruction
 
 The [reconstruction guide](depth_v3_reconstruction/README.md) covers installation, video input, options and outputs. The [sample reconstruction](depth_v3_reconstruction/output/test) includes frames, a point cloud and meshes. Supply your own video to run the workflow. The DA3 model downloads separately.
+
+![Point cloud of a rock and surrounding grass reconstructed from phone video](IMAGES/point%20cloud.png)
 
 ## Repository notes
 

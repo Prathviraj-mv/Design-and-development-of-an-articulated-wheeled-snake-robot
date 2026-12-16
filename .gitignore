@@ -1,5 +1,4 @@
 # Keep local credentials out of future commits
-wifi_config.h
 .env
 .env.*
 *.pem

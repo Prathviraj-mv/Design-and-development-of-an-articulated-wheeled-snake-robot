@@ -4,7 +4,6 @@
 #include <Adafruit_PWMServoDriver.h>
 #include <WiFi.h>
 #include <WebServer.h>
-#include "wifi_config.h"  // Local network settings. See the repository README.
 
 // =====================================================
 // BTS7960 MOTOR DRIVER
@@ -59,6 +58,11 @@ int servoAngles[SERVO_COUNT] = {
 // =====================================================
 
 #define COMMAND_BUFFER_SIZE 100
+
+// Change these two values before uploading. Keep the ESP32 and this computer
+// connected to the same Wi-Fi hotspot.
+const char *WIFI_SSID = "YOUR_HOTSPOT_NAME";
+const char *WIFI_PASSWORD = "#####";
 
 WebServer server(80);
 char motorDirection = 'X';

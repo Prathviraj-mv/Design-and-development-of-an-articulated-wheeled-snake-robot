@@ -1,6 +1,6 @@
-# Snake Robot: Vision and Reconstruction
+# Snake Robot: Control, Vision and Reconstruction
 
-This final-year project explores how a wheeled snake robot can use a single camera to estimate depth, detect obstacles and track motion. A separate workflow reconstructs 3D scenes from phone video.
+This final-year project combines a wheeled snake robot with a Wi-Fi controller and camera-based perception. The desktop controller sends motor and servo commands to an ESP32. Separate vision tools estimate depth, detect obstacles, track motion and reconstruct 3D scenes from phone video.
 
 ## Physical prototype
 
@@ -16,6 +16,7 @@ This final-year project explores how a wheeled snake robot can use a single came
 
 | Path | Purpose |
 | --- | --- |
+| [`robot_control/`](robot_control/) | Pygame desktop controller and ESP32 firmware for the drive motor and six servos. |
 | `perception/` | Webcam capture, Depth Anything V2 metric depth, filtering, obstacle detection and live dashboards. |
 | `neuromorphic/` | Emulated brightness-change events, time surfaces, optical flow and tracking. |
 | `depth_v3_reconstruction/` | Video sampling and Depth Anything 3-based point-cloud and mesh reconstruction. See its [README](depth_v3_reconstruction/README.md). |
@@ -30,6 +31,22 @@ The depth path is **camera → metric depth → depth filtering → obstacle reg
 ## Download the workspace
 
 Install [Git LFS](https://git-lfs.com/) before cloning. The V2 checkpoint, upstream demo clips, some figures and 3D assets use LFS. To fetch them in an existing clone, run `git lfs install` and `git lfs pull` from the repository root.
+
+## Control the physical robot
+
+The [desktop controller](robot_control/snake_robot_controller.py) and [ESP32 firmware](robot_control/snake_robot_firmware/snake_robot_firmware.ino) run independently of the vision tools.
+
+1. Open the firmware sketch in Arduino IDE with the ESP32 board package and the Adafruit PWM Servo Driver Library installed.
+2. Set `WIFI_SSID` and `WIFI_PASSWORD` in a local copy of the sketch. Keep real credentials out of Git. Upload the sketch and read the ESP32 IP address in Serial Monitor at 115200 baud.
+3. Connect the computer to the same Wi-Fi network. Set `ROBOT_HOST` in the Python controller to the IP address printed by the ESP32.
+4. From the project root, run the following commands and select **Connect** in the controller.
+
+```powershell
+python -m pip install pygame
+python robot_control\snake_robot_controller.py
+```
+
+Use **W** and **S** for forward and reverse, **A** and **D** to steer, and **X** to stop and center the servos.
 
 ## Setup: live vision
 
